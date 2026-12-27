@@ -1,0 +1,12 @@
+{
+  "item.tenrings.ten_rings": "Thập Hoàn",
+  "tenrings.tip": "Chuột phải • Phá địa hình và gây sát thương lớn phía trước",
+  "tenrings.preview": "Cúi + chuột phải để chỉ xem phim • Trong phim: Esc để tự nhìn quanh, Shift để hủy",
+  "gamerule.tenringsBreakBlocks": "Thập Hoàn phá block",
+  "gamerule.tenrings.break_blocks": "Thập Hoàn phá block",
+  "key.tenrings.view": "Thập Hoàn • Bật/tắt phim",
+  "tenrings.view": "Đổi góc xem trong mục Phím điều khiển • Thập Hoàn",
+  "tenrings.movie": "Thập Hoàn • Góc máy điện ảnh",
+  "tenrings.world": "Thập Hoàn • Xem trong thế giới",
+  "tenrings.gl": "Thập Hoàn cần OpenGL. Hãy chọn OpenGL trong cài đặt hình ảnh rồi khởi động lại Minecraft."
+}

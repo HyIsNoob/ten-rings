@@ -1,0 +1,2718 @@
+[
+ {
+  "time": 0,
+  "role": "height",
+  "source": 735350,
+  "length": 25.293,
+  "db": -38,
+  "bed": true,
+  "hz": [
+   70,
+   900
+  ]
+ },
+ {
+  "time": 0,
+  "role": "sky chamber",
+  "source": 864689,
+  "length": 25.293,
+  "db": -19.5,
+  "bed": true,
+  "hz": [
+   40,
+   420
+  ]
+ },
+ {
+  "time": 0.05,
+  "role": "sky closing",
+  "source": 366091,
+  "offset": 0.02,
+  "rate": 1.0,
+  "length": 2.75,
+  "db": -20,
+  "pan": 0,
+  "reverse": false,
+  "hz": [
+   32,
+   620
+  ]
+ },
+ {
+  "time": 0.3,
+  "role": "sky seam",
+  "source": 843339,
+  "offset": 2.86,
+  "rate": 0.7,
+  "length": 2.4,
+  "db": -27,
+  "pan": -0.35,
+  "reverse": false,
+  "hz": [
+   60,
+   1500
+  ]
+ },
+ {
+  "time": 2.76,
+  "role": "boot",
+  "source": 621138,
+  "offset": 0,
+  "rate": 0.8,
+  "length": 0.51,
+  "db": -25,
+  "pan": -0.22,
+  "reverse": false,
+  "hz": [
+   70,
+   4200
+  ]
+ },
+ {
+  "time": 2.79,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 1.925,
+  "db": -22
+ },
+ {
+  "time": 2.83935,
+  "role": "sleeve",
+  "source": 495390,
+  "offset": 2.86,
+  "rate": 0.92,
+  "length": 0.67392,
+  "db": -26,
+  "pan": 0.29,
+  "reverse": false,
+  "hz": [
+   86,
+   9600
+  ]
+ },
+ {
+  "time": 2.87,
+  "role": "bands lift",
+  "source": 333515,
+  "offset": 0.65,
+  "rate": 0.92,
+  "length": 1.28,
+  "db": -21,
+  "pan": [
+   -0.29,
+   0.15
+  ],
+  "reverse": false,
+  "hz": [
+   35,
+   7200
+  ]
+ },
+ {
+  "time": 3.054,
+  "role": "sweep edge",
+  "source": 475893,
+  "offset": 0,
+  "rate": 1.0,
+  "length": 1.36,
+  "db": -29,
+  "pan": [
+   0.36000000000000004,
+   -0.36000000000000004
+  ],
+  "reverse": false,
+  "hz": [
+   95,
+   3900
+  ]
+ },
+ {
+  "time": 3.09071,
+  "role": "sleeve",
+  "source": 495390,
+  "offset": 1.44,
+  "rate": 1.13,
+  "length": 0.54867,
+  "db": -26,
+  "pan": -0.31,
+  "reverse": false,
+  "hz": [
+   86,
+   9600
+  ]
+ },
+ {
+  "time": 3.2,
+  "role": "ring engine D",
+  "source": "mix.py",
+  "length": 22.093,
+  "db": -15.4
+ },
+ {
+  "time": 3.214,
+  "role": "sweep body",
+  "source": 449992,
+  "offset": 0,
+  "rate": 0.7749999999999999,
+  "length": 0.92,
+  "db": -20.5,
+  "pan": [
+   0.4,
+   -0.4
+  ],
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 3.33,
+  "role": "bands lift",
+  "source": 342603,
+  "offset": 4.467,
+  "rate": 0.651,
+  "length": 1.2,
+  "db": -25,
+  "pan": 0,
+  "reverse": false,
+  "hz": [
+   45,
+   900
+  ]
+ },
+ {
+  "time": 3.38,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.15,
+  "db": -18.5
+ },
+ {
+  "time": 3.43,
+  "role": "sweep wake",
+  "source": 60002,
+  "offset": 0,
+  "rate": 0.55,
+  "length": 0.75546,
+  "db": -36,
+  "pan": [
+   0.12,
+   -0.4
+  ],
+  "reverse": false,
+  "hz": [
+   140,
+   2600
+  ]
+ },
+ {
+  "time": 3.72,
+  "role": "ten leave",
+  "source": 475893,
+  "offset": 0.06,
+  "rate": 0.84,
+  "length": 1.7,
+  "db": -20,
+  "pan": [
+   -0.2,
+   0.2
+  ],
+  "reverse": false,
+  "hz": [
+   48,
+   3800
+  ]
+ },
+ {
+  "time": 3.8,
+  "role": "ground hum",
+  "source": 760509,
+  "length": 21.493,
+  "db": -17.5,
+  "bed": true,
+  "hz": [
+   28,
+   210
+  ]
+ },
+ {
+  "time": 4.12,
+  "role": "fan opens",
+  "source": 60026,
+  "offset": 0,
+  "rate": 0.62,
+  "length": 0.62,
+  "db": -31,
+  "pan": [
+   0.2,
+   0.85
+  ],
+  "reverse": false,
+  "hz": [
+   120,
+   4600
+  ]
+ },
+ {
+  "time": 4.19,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.6,
+  "db": -15.5
+ },
+ {
+  "time": 4.19,
+  "role": "ten leave",
+  "source": 741175,
+  "offset": 0,
+  "rate": 1.1,
+  "length": 2.2,
+  "db": -21,
+  "pan": 0,
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 4.22,
+  "role": "fan opens",
+  "source": 60026,
+  "offset": 0,
+  "rate": 0.67,
+  "length": 0.62,
+  "db": -31,
+  "pan": [
+   -0.2,
+   -0.85
+  ],
+  "reverse": false,
+  "hz": [
+   120,
+   4600
+  ]
+ },
+ {
+  "time": 4.32,
+  "role": "fan opens",
+  "source": 60026,
+  "offset": 0,
+  "rate": 0.72,
+  "length": 0.62,
+  "db": -31,
+  "pan": [
+   0.2,
+   0.85
+  ],
+  "reverse": false,
+  "hz": [
+   120,
+   4600
+  ]
+ },
+ {
+  "time": 4.42,
+  "role": "fan opens",
+  "source": 60026,
+  "offset": 0,
+  "rate": 0.77,
+  "length": 0.62,
+  "db": -31,
+  "pan": [
+   -0.2,
+   -0.85
+  ],
+  "reverse": false,
+  "hz": [
+   120,
+   4600
+  ]
+ },
+ {
+  "time": 4.468,
+  "role": "sweep edge",
+  "source": 475893,
+  "offset": 0,
+  "rate": 0.7272727272727273,
+  "length": 1.87,
+  "db": -30,
+  "pan": [
+   0.675,
+   -0.675
+  ],
+  "reverse": false,
+  "hz": [
+   95,
+   3900
+  ]
+ },
+ {
+  "time": 4.52,
+  "role": "fan opens",
+  "source": 60026,
+  "offset": 0,
+  "rate": 0.8200000000000001,
+  "length": 0.59775,
+  "db": -31,
+  "pan": [
+   0.2,
+   0.85
+  ],
+  "reverse": false,
+  "hz": [
+   120,
+   4600
+  ]
+ },
+ {
+  "time": 4.688,
+  "role": "sweep body",
+  "source": 449992,
+  "offset": 0,
+  "rate": 0.5636363636363636,
+  "length": 1.265,
+  "db": -21.5,
+  "pan": [
+   0.75,
+   -0.75
+  ],
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 5.03,
+  "role": "sweep wake",
+  "source": 60002,
+  "offset": 0,
+  "rate": 0.55,
+  "length": 0.75546,
+  "db": -37,
+  "pan": [
+   0.22499999999999998,
+   -0.75
+  ],
+  "reverse": false,
+  "hz": [
+   140,
+   2600
+  ]
+ },
+ {
+  "time": 5.14989,
+  "role": "rotor",
+  "source": 334003,
+  "offset": 2.9,
+  "rate": [
+   0.62,
+   0.95
+  ],
+  "length": 11.40383,
+  "db": -23,
+  "pan": 0,
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 5.518,
+  "role": "sweep edge",
+  "source": 475893,
+  "offset": 0,
+  "rate": 0.7272727272727273,
+  "length": 1.87,
+  "db": -29,
+  "pan": [
+   -0.675,
+   0.675
+  ],
+  "reverse": false,
+  "hz": [
+   95,
+   3900
+  ]
+ },
+ {
+  "time": 5.738,
+  "role": "sweep body",
+  "source": 449992,
+  "offset": 0,
+  "rate": 0.5636363636363636,
+  "length": 1.265,
+  "db": -20.5,
+  "pan": [
+   -0.75,
+   0.75
+  ],
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 6.08,
+  "role": "sweep wake",
+  "source": 60002,
+  "offset": 0,
+  "rate": 0.55,
+  "length": 0.75546,
+  "db": -36,
+  "pan": [
+   -0.22499999999999998,
+   0.75
+  ],
+  "reverse": false,
+  "hz": [
+   140,
+   2600
+  ]
+ },
+ {
+  "time": 6.558,
+  "role": "sweep edge",
+  "source": 475893,
+  "offset": 0,
+  "rate": 0.7272727272727273,
+  "length": 1.87,
+  "db": -25.5,
+  "pan": [
+   0.675,
+   -0.675
+  ],
+  "reverse": false,
+  "hz": [
+   95,
+   3900
+  ]
+ },
+ {
+  "time": 6.778,
+  "role": "sweep body",
+  "source": 449992,
+  "offset": 0,
+  "rate": 0.5636363636363636,
+  "length": 1.265,
+  "db": -17.0,
+  "pan": [
+   0.75,
+   -0.75
+  ],
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 7.12,
+  "role": "sweep wake",
+  "source": 60002,
+  "offset": 0,
+  "rate": 0.55,
+  "length": 0.75546,
+  "db": -32.5,
+  "pan": [
+   0.22499999999999998,
+   -0.75
+  ],
+  "reverse": false,
+  "hz": [
+   140,
+   2600
+  ]
+ },
+ {
+  "time": 7.2,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.975,
+  "db": -14.5
+ },
+ {
+  "time": 7.2,
+  "role": "low brass D2",
+  "source": "mix.py",
+  "length": 3.2,
+  "db": -27.0
+ },
+ {
+  "time": 7.2,
+  "role": "low brass A2",
+  "source": "mix.py",
+  "length": 3.2,
+  "db": -28.6
+ },
+ {
+  "time": 7.24221,
+  "role": "sleeve",
+  "source": 495390,
+  "offset": 0.074,
+  "rate": 0.9585391669440022,
+  "length": 0.64681,
+  "db": -26,
+  "pan": 0.31,
+  "reverse": false,
+  "hz": [
+   86,
+   9600
+  ]
+ },
+ {
+  "time": 7.618,
+  "role": "sweep edge",
+  "source": 475893,
+  "offset": 0,
+  "rate": 0.7272727272727273,
+  "length": 1.87,
+  "db": -29.5,
+  "pan": [
+   -0.675,
+   0.675
+  ],
+  "reverse": false,
+  "hz": [
+   95,
+   3900
+  ]
+ },
+ {
+  "time": 7.838,
+  "role": "sweep body",
+  "source": 449992,
+  "offset": 0,
+  "rate": 0.5636363636363636,
+  "length": 1.265,
+  "db": -21.0,
+  "pan": [
+   -0.75,
+   0.75
+  ],
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 8.18,
+  "role": "sweep wake",
+  "source": 60002,
+  "offset": 0,
+  "rate": 0.55,
+  "length": 0.75546,
+  "db": -36.5,
+  "pan": [
+   -0.22499999999999998,
+   0.75
+  ],
+  "reverse": false,
+  "hz": [
+   140,
+   2600
+  ]
+ },
+ {
+  "time": 8.60153,
+  "role": "sleeve",
+  "source": 495390,
+  "offset": 1.44,
+  "rate": 0.863435825712643,
+  "length": 0.71806,
+  "db": -26,
+  "pan": -0.31,
+  "reverse": false,
+  "hz": [
+   86,
+   9600
+  ]
+ },
+ {
+  "time": 8.668,
+  "role": "sweep edge",
+  "source": 475893,
+  "offset": 0,
+  "rate": 0.7272727272727273,
+  "length": 1.87,
+  "db": -29,
+  "pan": [
+   0.675,
+   -0.675
+  ],
+  "reverse": false,
+  "hz": [
+   95,
+   3900
+  ]
+ },
+ {
+  "time": 8.888,
+  "role": "sweep body",
+  "source": 449992,
+  "offset": 0,
+  "rate": 0.5636363636363636,
+  "length": 1.265,
+  "db": -20.5,
+  "pan": [
+   0.75,
+   -0.75
+  ],
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 9.23,
+  "role": "sweep wake",
+  "source": 60002,
+  "offset": 0,
+  "rate": 0.55,
+  "length": 0.75546,
+  "db": -36,
+  "pan": [
+   0.22499999999999998,
+   -0.75
+  ],
+  "reverse": false,
+  "hz": [
+   140,
+   2600
+  ]
+ },
+ {
+  "time": 9.678,
+  "role": "sweep edge",
+  "source": 475893,
+  "offset": 0,
+  "rate": 0.7272727272727273,
+  "length": 1.87,
+  "db": -27.5,
+  "pan": [
+   -0.675,
+   0.675
+  ],
+  "reverse": false,
+  "hz": [
+   95,
+   3900
+  ]
+ },
+ {
+  "time": 9.7,
+  "role": "sky turns over",
+  "source": 366091,
+  "offset": 0.15,
+  "rate": 1.2,
+  "length": 1.95,
+  "db": -18,
+  "pan": 0,
+  "reverse": false,
+  "hz": [
+   40,
+   520
+  ]
+ },
+ {
+  "time": 9.898,
+  "role": "sweep body",
+  "source": 449992,
+  "offset": 0,
+  "rate": 0.5636363636363636,
+  "length": 1.265,
+  "db": -19.0,
+  "pan": [
+   -0.75,
+   0.75
+  ],
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 9.91498,
+  "role": "sleeve",
+  "source": 495390,
+  "offset": 2.86,
+  "rate": 0.8779483150757406,
+  "length": 0.70619,
+  "db": -26,
+  "pan": 0.31,
+  "reverse": false,
+  "hz": [
+   86,
+   9600
+  ]
+ },
+ {
+  "time": 10.24,
+  "role": "sweep wake",
+  "source": 60002,
+  "offset": 0,
+  "rate": 0.55,
+  "length": 0.75546,
+  "db": -34.5,
+  "pan": [
+   -0.22499999999999998,
+   0.75
+  ],
+  "reverse": false,
+  "hz": [
+   140,
+   2600
+  ]
+ },
+ {
+  "time": 10.37,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.3,
+  "db": -20
+ },
+ {
+  "time": 10.783,
+  "role": "sweep edge",
+  "source": 475893,
+  "offset": 0,
+  "rate": 0.5925925925925926,
+  "length": 2.295,
+  "db": -24.5,
+  "pan": [
+   0.675,
+   -0.675
+  ],
+  "reverse": false,
+  "hz": [
+   95,
+   3900
+  ]
+ },
+ {
+  "time": 11.053,
+  "role": "sweep body",
+  "source": 449992,
+  "offset": 0,
+  "rate": 0.4592592592592592,
+  "length": 1.5525,
+  "db": -16.0,
+  "pan": [
+   0.75,
+   -0.75
+  ],
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 11.07489,
+  "role": "sleeve",
+  "source": 495390,
+  "offset": 5.1,
+  "rate": 0.9225341049533214,
+  "length": 0.67206,
+  "db": -26,
+  "pan": -0.31,
+  "reverse": false,
+  "hz": [
+   86,
+   9600
+  ]
+ },
+ {
+  "time": 11.5,
+  "role": "sweep wake",
+  "source": 60002,
+  "offset": 0,
+  "rate": 0.55,
+  "length": 0.75546,
+  "db": -31.5,
+  "pan": [
+   0.22499999999999998,
+   -0.75
+  ],
+  "reverse": false,
+  "hz": [
+   140,
+   2600
+  ]
+ },
+ {
+  "time": 11.6,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 3.125,
+  "db": -13.2
+ },
+ {
+  "time": 11.6,
+  "role": "flip",
+  "source": 741175,
+  "offset": 0,
+  "rate": 0.95,
+  "length": 2.6,
+  "db": -20.5,
+  "pan": 0,
+  "reverse": false,
+  "hz": [
+   36,
+   1900
+  ]
+ },
+ {
+  "time": 11.6,
+  "role": "low brass D2",
+  "source": "mix.py",
+  "length": 3.5,
+  "db": -23.5
+ },
+ {
+  "time": 11.6,
+  "role": "low brass A2",
+  "source": "mix.py",
+  "length": 3.5,
+  "db": -25.1
+ },
+ {
+  "time": 11.6,
+  "role": "low brass D3",
+  "source": "mix.py",
+  "length": 3.5,
+  "db": -26.7
+ },
+ {
+  "time": 11.713,
+  "role": "sweep edge",
+  "source": 475893,
+  "offset": 0,
+  "rate": 0.5925925925925926,
+  "length": 2.295,
+  "db": -27.5,
+  "pan": [
+   -0.675,
+   0.675
+  ],
+  "reverse": false,
+  "hz": [
+   95,
+   3900
+  ]
+ },
+ {
+  "time": 11.983,
+  "role": "sweep body",
+  "source": 449992,
+  "offset": 0,
+  "rate": 0.4592592592592592,
+  "length": 1.5525,
+  "db": -19.0,
+  "pan": [
+   -0.75,
+   0.75
+  ],
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 12.43,
+  "role": "sweep wake",
+  "source": 60002,
+  "offset": 0,
+  "rate": 0.55,
+  "length": 0.75546,
+  "db": -34.5,
+  "pan": [
+   -0.22499999999999998,
+   0.75
+  ],
+  "reverse": false,
+  "hz": [
+   140,
+   2600
+  ]
+ },
+ {
+  "time": 12.613,
+  "role": "sweep edge",
+  "source": 475893,
+  "offset": 0,
+  "rate": 0.5925925925925926,
+  "length": 2.295,
+  "db": -27.5,
+  "pan": [
+   0.675,
+   -0.675
+  ],
+  "reverse": false,
+  "hz": [
+   95,
+   3900
+  ]
+ },
+ {
+  "time": 12.883,
+  "role": "sweep body",
+  "source": 449992,
+  "offset": 0,
+  "rate": 0.4592592592592592,
+  "length": 1.5525,
+  "db": -19.0,
+  "pan": [
+   0.75,
+   -0.75
+  ],
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 13.33,
+  "role": "sweep wake",
+  "source": 60002,
+  "offset": 0,
+  "rate": 0.55,
+  "length": 0.75546,
+  "db": -34.5,
+  "pan": [
+   0.22499999999999998,
+   -0.75
+  ],
+  "reverse": false,
+  "hz": [
+   140,
+   2600
+  ]
+ },
+ {
+  "time": 13.413,
+  "role": "sweep edge",
+  "source": 475893,
+  "offset": 0,
+  "rate": 0.5925925925925926,
+  "length": 2.295,
+  "db": -27,
+  "pan": [
+   -0.675,
+   0.675
+  ],
+  "reverse": false,
+  "hz": [
+   95,
+   3900
+  ]
+ },
+ {
+  "time": 13.67,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.3,
+  "db": -19
+ },
+ {
+  "time": 13.683,
+  "role": "sweep body",
+  "source": 449992,
+  "offset": 0,
+  "rate": 0.4592592592592592,
+  "length": 1.5525,
+  "db": -18.5,
+  "pan": [
+   -0.75,
+   0.75
+  ],
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 14.13,
+  "role": "sweep wake",
+  "source": 60002,
+  "offset": 0,
+  "rate": 0.55,
+  "length": 0.75546,
+  "db": -34,
+  "pan": [
+   -0.22499999999999998,
+   0.75
+  ],
+  "reverse": false,
+  "hz": [
+   140,
+   2600
+  ]
+ },
+ {
+  "time": 14.213,
+  "role": "sweep edge",
+  "source": 475893,
+  "offset": 0,
+  "rate": 0.5925925925925926,
+  "length": 2.295,
+  "db": -26.5,
+  "pan": [
+   0.675,
+   -0.675
+  ],
+  "reverse": false,
+  "hz": [
+   95,
+   3900
+  ]
+ },
+ {
+  "time": 14.2231,
+  "role": "sleeve",
+  "source": 495390,
+  "offset": 0.074,
+  "rate": 0.9630633257091535,
+  "length": 0.64377,
+  "db": -26,
+  "pan": 0.31,
+  "reverse": false,
+  "hz": [
+   86,
+   9600
+  ]
+ },
+ {
+  "time": 14.483,
+  "role": "sweep body",
+  "source": 449992,
+  "offset": 0,
+  "rate": 0.4592592592592592,
+  "length": 1.5525,
+  "db": -18.0,
+  "pan": [
+   0.75,
+   -0.75
+  ],
+  "reverse": false,
+  "hz": [
+   40,
+   1500
+  ]
+ },
+ {
+  "time": 14.9,
+  "role": "open sea",
+  "source": 376801,
+  "length": 10.393,
+  "db": -29,
+  "bed": true,
+  "hz": [
+   60,
+   1900
+  ]
+ },
+ {
+  "time": 14.93,
+  "role": "sweep wake",
+  "source": 60002,
+  "offset": 0,
+  "rate": 0.55,
+  "length": 0.75546,
+  "db": -33.5,
+  "pan": [
+   0.22499999999999998,
+   -0.75
+  ],
+  "reverse": false,
+  "hz": [
+   140,
+   2600
+  ]
+ },
+ {
+  "time": 15.0,
+  "role": "bow wave",
+  "source": 376801,
+  "offset": 20.65,
+  "rate": [
+   0.7,
+   0.95
+  ],
+  "length": 3.4,
+  "db": -20,
+  "pan": [
+   0.69,
+   -0.69
+  ],
+  "reverse": false,
+  "hz": [
+   50,
+   4200
+  ]
+ },
+ {
+  "time": 15.36,
+  "role": "surf",
+  "source": 376801,
+  "offset": 24.84,
+  "rate": 0.66,
+  "length": 2.6,
+  "db": -22,
+  "pan": [
+   0.36,
+   -0.48
+  ],
+  "reverse": false,
+  "hz": [
+   45,
+   3200
+  ]
+ },
+ {
+  "time": 15.43,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.6,
+  "db": -15.5
+ },
+ {
+  "time": 15.45,
+  "role": "spray",
+  "source": 406220,
+  "offset": 0,
+  "rate": 0.78,
+  "length": 1.15,
+  "db": -25,
+  "pan": 0.45,
+  "reverse": false,
+  "hz": [
+   440,
+   7400
+  ]
+ },
+ {
+  "time": 16.45372,
+  "role": "slam water",
+  "source": 376801,
+  "offset": 24.88,
+  "rate": 0.85,
+  "length": 2.0,
+  "db": -22,
+  "pan": [
+   -0.6,
+   0.5
+  ],
+  "reverse": false,
+  "hz": [
+   80,
+   5200
+  ]
+ },
+ {
+  "time": 16.50372,
+  "role": "slam wall",
+  "source": 366091,
+  "offset": 0.02,
+  "rate": 0.86,
+  "length": 2.4,
+  "db": -17.5,
+  "pan": 0,
+  "reverse": false,
+  "hz": [
+   30,
+   900
+  ]
+ },
+ {
+  "time": 16.55372,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 3.5,
+  "db": -10.8
+ },
+ {
+  "time": 16.55372,
+  "role": "slam",
+  "source": 741175,
+  "offset": 0,
+  "rate": 1.0,
+  "length": 3.6,
+  "db": -15.2,
+  "pan": 0,
+  "reverse": false,
+  "hz": [
+   32,
+   4200
+  ]
+ },
+ {
+  "time": 16.56372,
+  "role": "stone gives",
+  "source": 843339,
+  "offset": 3.189,
+  "rate": 0.7,
+  "length": 2.1,
+  "db": -21,
+  "pan": 0.2,
+  "reverse": false,
+  "hz": [
+   80,
+   5200
+  ]
+ },
+ {
+  "time": 16.6,
+  "role": "ground fails",
+  "source": 366086,
+  "offset": 0.09,
+  "rate": 0.82,
+  "length": 1.9,
+  "db": -18.0,
+  "pan": [
+   0.3,
+   -0.3
+  ],
+  "reverse": false,
+  "hz": [
+   44,
+   3400
+  ]
+ },
+ {
+  "time": 16.60372,
+  "role": "low brass Bb1",
+  "source": "mix.py",
+  "length": 4.2,
+  "db": -24.0
+ },
+ {
+  "time": 16.60372,
+  "role": "low brass F2",
+  "source": "mix.py",
+  "length": 4.2,
+  "db": -25.6
+ },
+ {
+  "time": 16.63,
+  "role": "bass press",
+  "source": "mix.py",
+  "length": 1.75,
+  "db": -17.0
+ },
+ {
+  "time": 16.66,
+  "role": "crumbling ground",
+  "source": "843339+554148+179341+422623",
+  "length": 1.19,
+  "pieces": 14
+ },
+ {
+  "time": 16.78,
+  "role": "under load",
+  "source": 760509,
+  "offset": 1.37,
+  "rate": 1.15,
+  "length": 8.4,
+  "db": -21,
+  "pan": 0,
+  "reverse": false,
+  "hz": [
+   26,
+   300
+  ]
+ },
+ {
+  "time": 16.85372340425532,
+  "role": "crumbling ground",
+  "source": "843339+554148+179341+422623",
+  "length": 8.44,
+  "pieces": 117
+ },
+ {
+  "time": 17.1,
+  "role": "grinding slabs",
+  "source": 843339,
+  "offset": 1.2,
+  "rate": 0.42,
+  "length": 2.2,
+  "db": -24,
+  "pan": [
+   -0.3,
+   0.2
+  ],
+  "reverse": false,
+  "hz": [
+   38,
+   950
+  ]
+ },
+ {
+  "time": 17.80785,
+  "role": "discharge",
+  "source": 341611,
+  "offset": 0.71,
+  "rate": 0.5587626798124465,
+  "length": 0.75,
+  "db": -24.5,
+  "pan": -0.21940206600621284,
+  "reverse": false,
+  "hz": [
+   58,
+   2800
+  ]
+ },
+ {
+  "time": 17.83785,
+  "role": "discharge edge",
+  "source": 341609,
+  "offset": 0.8427443546803897,
+  "rate": 0.6827505750136549,
+  "length": 0.3,
+  "db": -28,
+  "pan": -0.21940206600621284,
+  "reverse": false,
+  "hz": [
+   300,
+   5200
+  ]
+ },
+ {
+  "time": 17.9,
+  "role": "iron groan",
+  "source": 172411,
+  "offset": 8.05,
+  "rate": [
+   0.5,
+   0.59
+  ],
+  "length": 2.6,
+  "db": -24.5,
+  "pan": [
+   -0.4,
+   0.2
+  ],
+  "reverse": false,
+  "hz": [
+   48,
+   1700
+  ]
+ },
+ {
+  "time": 18.28544,
+  "role": "discharge",
+  "source": 341611,
+  "offset": 6.35,
+  "rate": 0.6133180447113483,
+  "length": 0.75,
+  "db": -24.5,
+  "pan": -0.5744020660062127,
+  "reverse": false,
+  "hz": [
+   58,
+   2800
+  ]
+ },
+ {
+  "time": 18.31544,
+  "role": "discharge edge",
+  "source": 341609,
+  "offset": 1.42458748532394,
+  "rate": 0.7193160638252887,
+  "length": 0.3,
+  "db": -28,
+  "pan": -0.5744020660062127,
+  "reverse": false,
+  "hz": [
+   300,
+   5200
+  ]
+ },
+ {
+  "time": 18.6,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.915,
+  "db": -14.4
+ },
+ {
+  "time": 18.6,
+  "role": "ground fails",
+  "source": 366086,
+  "offset": 0.09,
+  "rate": 0.82,
+  "length": 1.9,
+  "db": -17.3,
+  "pan": [
+   -0.3,
+   0.3
+  ],
+  "reverse": false,
+  "hz": [
+   44,
+   3400
+  ]
+ },
+ {
+  "time": 18.63,
+  "role": "bass press",
+  "source": "mix.py",
+  "length": 1.59,
+  "db": -15.9
+ },
+ {
+  "time": 18.66,
+  "role": "crumbling ground",
+  "source": "843339+554148+179341+422623",
+  "length": 1.19,
+  "pieces": 18
+ },
+ {
+  "time": 18.91972,
+  "role": "discharge",
+  "source": 341611,
+  "offset": 6.35,
+  "rate": 0.5612994122932927,
+  "length": 0.75,
+  "db": -24.5,
+  "pan": 0.5744020660062127,
+  "reverse": false,
+  "hz": [
+   58,
+   2800
+  ]
+ },
+ {
+  "time": 18.94972,
+  "role": "discharge edge",
+  "source": 341609,
+  "offset": 1.8308085018086588,
+  "rate": 0.5056157875602484,
+  "length": 0.3,
+  "db": -28,
+  "pan": 0.5744020660062127,
+  "reverse": false,
+  "hz": [
+   300,
+   5200
+  ]
+ },
+ {
+  "time": 19.0,
+  "role": "grinding slabs",
+  "source": 366086,
+  "offset": 3.2,
+  "rate": 0.5,
+  "length": 3.0,
+  "db": -23,
+  "pan": [
+   0.35,
+   -0.2
+  ],
+  "reverse": false,
+  "hz": [
+   38,
+   1100
+  ]
+ },
+ {
+  "time": 19.37942,
+  "role": "discharge",
+  "source": 341611,
+  "offset": 4.92,
+  "rate": 0.6897375076967935,
+  "length": 0.75,
+  "db": -24.5,
+  "pan": 0.21940206600621273,
+  "reverse": false,
+  "hz": [
+   58,
+   2800
+  ]
+ },
+ {
+  "time": 19.40942,
+  "role": "discharge edge",
+  "source": 341609,
+  "offset": 3.2130755703988294,
+  "rate": 0.6566594522572025,
+  "length": 0.3,
+  "db": -28,
+  "pan": 0.21940206600621273,
+  "reverse": false,
+  "hz": [
+   300,
+   5200
+  ]
+ },
+ {
+  "time": 19.70186,
+  "role": "discharge",
+  "source": 341611,
+  "offset": 0.71,
+  "rate": 0.5163372715525552,
+  "length": 0.75,
+  "db": -24.5,
+  "pan": -0.2194020660062123,
+  "reverse": false,
+  "hz": [
+   58,
+   2800
+  ]
+ },
+ {
+  "time": 19.73186,
+  "role": "discharge edge",
+  "source": 341609,
+  "offset": 4.333072813781556,
+  "rate": 0.5990351924355359,
+  "length": 0.3,
+  "db": -28,
+  "pan": -0.2194020660062123,
+  "reverse": false,
+  "hz": [
+   300,
+   5200
+  ]
+ },
+ {
+  "time": 20.0,
+  "role": "iron groan",
+  "source": 878048,
+  "offset": 0.88,
+  "rate": [
+   0.5,
+   0.59
+  ],
+  "length": 2.3,
+  "db": -25,
+  "pan": [
+   0.42,
+   -0.21
+  ],
+  "reverse": false,
+  "hz": [
+   48,
+   1700
+  ]
+ },
+ {
+  "time": 20.1,
+  "role": "low brass C2",
+  "source": "mix.py",
+  "length": 2.5,
+  "db": -24.5
+ },
+ {
+  "time": 20.1,
+  "role": "low brass G2",
+  "source": "mix.py",
+  "length": 2.5,
+  "db": -26.1
+ },
+ {
+  "time": 20.17478,
+  "role": "discharge",
+  "source": 341611,
+  "offset": 6.35,
+  "rate": 0.518117872260163,
+  "length": 0.75,
+  "db": -24.5,
+  "pan": -0.5744020660062126,
+  "reverse": false,
+  "hz": [
+   58,
+   2800
+  ]
+ },
+ {
+  "time": 20.20478,
+  "role": "discharge edge",
+  "source": 341609,
+  "offset": 5.318751498489177,
+  "rate": 0.7441371495610787,
+  "length": 0.3,
+  "db": -28,
+  "pan": -0.5744020660062126,
+  "reverse": false,
+  "hz": [
+   300,
+   5200
+  ]
+ },
+ {
+  "time": 20.4,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 3.005,
+  "db": -13.3
+ },
+ {
+  "time": 20.4,
+  "role": "ground fails",
+  "source": 366086,
+  "offset": 0.09,
+  "rate": 0.82,
+  "length": 1.9,
+  "db": -16.6,
+  "pan": [
+   0.3,
+   -0.3
+  ],
+  "reverse": false,
+  "hz": [
+   44,
+   3400
+  ]
+ },
+ {
+  "time": 20.43,
+  "role": "bass press",
+  "source": "mix.py",
+  "length": 1.43,
+  "db": -14.8
+ },
+ {
+  "time": 20.459999999999997,
+  "role": "crumbling ground",
+  "source": "843339+554148+179341+422623",
+  "length": 1.19,
+  "pieces": 19
+ },
+ {
+  "time": 20.50176,
+  "role": "discharge",
+  "source": 341611,
+  "offset": 3.48,
+  "rate": 0.5928420455646028,
+  "length": 0.75,
+  "db": -24.5,
+  "pan": 0.21940206600621273,
+  "reverse": false,
+  "hz": [
+   58,
+   2800
+  ]
+ },
+ {
+  "time": 20.53176,
+  "role": "discharge edge",
+  "source": 341609,
+  "offset": 4.027165263467218,
+  "rate": 0.6206818402604082,
+  "length": 0.3,
+  "db": -28,
+  "pan": 0.21940206600621273,
+  "reverse": false,
+  "hz": [
+   300,
+   5200
+  ]
+ },
+ {
+  "time": 20.97027,
+  "role": "discharge",
+  "source": 341611,
+  "offset": 0.71,
+  "rate": 0.563224465480668,
+  "length": 0.75,
+  "db": -24.5,
+  "pan": -0.71,
+  "reverse": false,
+  "hz": [
+   58,
+   2800
+  ]
+ },
+ {
+  "time": 21.00027,
+  "role": "discharge edge",
+  "source": 341609,
+  "offset": 6.118294530533098,
+  "rate": 0.6735780730330001,
+  "length": 0.3,
+  "db": -28,
+  "pan": -0.71,
+  "reverse": false,
+  "hz": [
+   300,
+   5200
+  ]
+ },
+ {
+  "time": 21.29223,
+  "role": "discharge",
+  "source": 341611,
+  "offset": 4.92,
+  "rate": 0.5620124361725971,
+  "length": 0.75,
+  "db": -24.5,
+  "pan": -0.5744020660062127,
+  "reverse": false,
+  "hz": [
+   58,
+   2800
+  ]
+ },
+ {
+  "time": 21.32223,
+  "role": "discharge edge",
+  "source": 341609,
+  "offset": 2.2725138766892385,
+  "rate": 0.5751819735890298,
+  "length": 0.3,
+  "db": -28,
+  "pan": -0.5744020660062127,
+  "reverse": false,
+  "hz": [
+   300,
+   5200
+  ]
+ },
+ {
+  "time": 21.60178,
+  "role": "discharge",
+  "source": 341611,
+  "offset": 0.71,
+  "rate": 0.5123788276264339,
+  "length": 0.75,
+  "db": -24.5,
+  "pan": -0.5744020660062126,
+  "reverse": false,
+  "hz": [
+   58,
+   2800
+  ]
+ },
+ {
+  "time": 21.63178,
+  "role": "discharge edge",
+  "source": 341609,
+  "offset": 0.7366786935220516,
+  "rate": 0.5409270928594694,
+  "length": 0.3,
+  "db": -28,
+  "pan": -0.5744020660062126,
+  "reverse": false,
+  "hz": [
+   300,
+   5200
+  ]
+ },
+ {
+  "time": 21.92825,
+  "role": "discharge",
+  "source": 341611,
+  "offset": 4.92,
+  "rate": 0.6915881123007241,
+  "length": 0.75,
+  "db": -24.5,
+  "pan": -0.21940206600621284,
+  "reverse": false,
+  "hz": [
+   58,
+   2800
+  ]
+ },
+ {
+  "time": 21.95825,
+  "role": "discharge edge",
+  "source": 341609,
+  "offset": 2.568979488678886,
+  "rate": 0.7073310175554314,
+  "length": 0.3,
+  "db": -28,
+  "pan": -0.21940206600621284,
+  "reverse": false,
+  "hz": [
+   300,
+   5200
+  ]
+ },
+ {
+  "time": 22.0,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 3.095,
+  "db": -12.2
+ },
+ {
+  "time": 22.0,
+  "role": "ground fails",
+  "source": 366086,
+  "offset": 0.09,
+  "rate": 0.82,
+  "length": 1.9,
+  "db": -15.9,
+  "pan": [
+   -0.3,
+   0.3
+  ],
+  "reverse": false,
+  "hz": [
+   44,
+   3400
+  ]
+ },
+ {
+  "time": 22.0,
+  "role": "grinding slabs",
+  "source": 366086,
+  "offset": 1.4,
+  "rate": 0.48,
+  "length": 3.29333,
+  "db": -19,
+  "pan": [
+   -0.35,
+   0.3
+  ],
+  "reverse": false,
+  "hz": [
+   36,
+   1300
+  ]
+ },
+ {
+  "time": 22.03,
+  "role": "bass press",
+  "source": "mix.py",
+  "length": 1.27,
+  "db": -13.7
+ },
+ {
+  "time": 22.06,
+  "role": "crumbling ground",
+  "source": "843339+554148+179341+422623",
+  "length": 1.19,
+  "pieces": 25
+ },
+ {
+  "time": 22.24492,
+  "role": "discharge",
+  "source": 341611,
+  "offset": 0.71,
+  "rate": 0.7198537280450782,
+  "length": 0.75,
+  "db": -24.5,
+  "pan": 0.21940206600621273,
+  "reverse": false,
+  "hz": [
+   58,
+   2800
+  ]
+ },
+ {
+  "time": 22.27492,
+  "role": "discharge edge",
+  "source": 341609,
+  "offset": 4.016445958029429,
+  "rate": 0.6587634912439371,
+  "length": 0.3,
+  "db": -28,
+  "pan": 0.21940206600621273,
+  "reverse": false,
+  "hz": [
+   300,
+   5200
+  ]
+ },
+ {
+  "time": 22.3,
+  "role": "iron groan",
+  "source": 172411,
+  "offset": 2.71,
+  "rate": [
+   0.55,
+   0.649
+  ],
+  "length": 2.9,
+  "db": -22,
+  "pan": [
+   -0.1,
+   0.05
+  ],
+  "reverse": false,
+  "hz": [
+   48,
+   1700
+  ]
+ },
+ {
+  "time": 22.37,
+  "role": "low brass D2",
+  "source": "mix.py",
+  "length": 2.923,
+  "db": -21.0
+ },
+ {
+  "time": 22.37,
+  "role": "low brass A2",
+  "source": "mix.py",
+  "length": 2.923,
+  "db": -22.6
+ },
+ {
+  "time": 22.37,
+  "role": "low brass D3",
+  "source": "mix.py",
+  "length": 2.923,
+  "db": -24.2
+ },
+ {
+  "time": 22.40047,
+  "role": "sleeve",
+  "source": 495390,
+  "offset": 1.44,
+  "rate": 1.0617887911705204,
+  "length": 0.58392,
+  "db": -26,
+  "pan": -0.31,
+  "reverse": false,
+  "hz": [
+   86,
+   9600
+  ]
+ },
+ {
+  "time": 22.9,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.15,
+  "db": -17
+ },
+ {
+  "time": 22.9,
+  "role": "inrush",
+  "source": 366091,
+  "offset": 0,
+  "rate": 1.05,
+  "length": 2.45333,
+  "db": -15.5,
+  "pan": 0,
+  "reverse": true,
+  "hz": [
+   32,
+   1600
+  ]
+ },
+ {
+  "time": 23.27,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.15,
+  "db": -15.5
+ },
+ {
+  "time": 23.4,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 3.185,
+  "db": -11.1
+ },
+ {
+  "time": 23.4,
+  "role": "ground fails",
+  "source": 366086,
+  "offset": 0.09,
+  "rate": 0.82,
+  "length": 1.9,
+  "db": -15.2,
+  "pan": [
+   0.3,
+   -0.3
+  ],
+  "reverse": false,
+  "hz": [
+   44,
+   3400
+  ]
+ },
+ {
+  "time": 23.43,
+  "role": "bass press",
+  "source": "mix.py",
+  "length": 1.11,
+  "db": -12.6
+ },
+ {
+  "time": 23.459999999999997,
+  "role": "crumbling ground",
+  "source": "843339+554148+179341+422623",
+  "length": 1.19,
+  "pieces": 21
+ },
+ {
+  "time": 24.0,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.15,
+  "db": -15
+ },
+ {
+  "time": 24.2,
+  "role": "inrush",
+  "source": 475893,
+  "offset": 0.54,
+  "rate": 0.98,
+  "length": 1.15333,
+  "db": -22,
+  "pan": [
+   0.32,
+   -0.1
+  ],
+  "reverse": true,
+  "hz": [
+   70,
+   2600
+  ]
+ },
+ {
+  "time": 24.28,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.15,
+  "db": -14.5
+ },
+ {
+  "time": 24.6,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 3.275,
+  "db": -10.0
+ },
+ {
+  "time": 24.6,
+  "role": "ground fails",
+  "source": 366086,
+  "offset": 0.09,
+  "rate": 0.82,
+  "length": 1.9,
+  "db": -14.5,
+  "pan": [
+   -0.3,
+   0.3
+  ],
+  "reverse": false,
+  "hz": [
+   44,
+   3400
+  ]
+ },
+ {
+  "time": 24.63,
+  "role": "bass press",
+  "source": "mix.py",
+  "length": 0.95,
+  "db": -11.5
+ },
+ {
+  "time": 24.66,
+  "role": "crumbling ground",
+  "source": "843339+554148+179341+422623",
+  "length": 1.19,
+  "pieces": 20
+ },
+ {
+  "time": 24.85,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.15,
+  "db": -13.5
+ },
+ {
+  "time": 25.05,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.15,
+  "db": -13
+ },
+ {
+  "time": 25.18,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.15,
+  "db": -12.5
+ },
+ {
+  "time": 25.62233,
+  "role": "blast crack",
+  "source": 333515,
+  "offset": 1.12,
+  "rate": 0.78,
+  "length": 1.71,
+  "db": -17,
+  "pan": 0.09,
+  "reverse": false,
+  "hz": [
+   90,
+   8200
+  ]
+ },
+ {
+  "time": 25.62733,
+  "role": "blast crack",
+  "source": 843339,
+  "offset": 3.189,
+  "rate": 0.74,
+  "length": 1.9,
+  "db": -14.5,
+  "pan": -0.13,
+  "reverse": false,
+  "hz": [
+   120,
+   8800
+  ]
+ },
+ {
+  "time": 25.63333,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 4.55,
+  "db": -7
+ },
+ {
+  "time": 25.63333,
+  "role": "blast",
+  "source": 741175,
+  "offset": 0,
+  "rate": 0.86,
+  "length": 5.6,
+  "db": -9.4,
+  "pan": 0,
+  "reverse": false,
+  "hz": [
+   28,
+   8200
+  ]
+ },
+ {
+  "time": 25.63333,
+  "role": "bass drop D",
+  "source": "score.py",
+  "length": 1.97,
+  "db": -13.2
+ },
+ {
+  "time": 25.64533,
+  "role": "low brass D2",
+  "source": "score.py",
+  "length": 2.05,
+  "db": -20.5
+ },
+ {
+  "time": 25.64533,
+  "role": "low brass A2",
+  "source": "score.py",
+  "length": 2.05,
+  "db": -23.5
+ },
+ {
+  "time": 25.64533,
+  "role": "low brass D3",
+  "source": "score.py",
+  "length": 2.05,
+  "db": -25.5
+ },
+ {
+  "time": 25.65333,
+  "role": "blast front",
+  "source": 760509,
+  "offset": 1.85,
+  "rate": 1.3,
+  "length": 5.4,
+  "db": -12.5,
+  "pan": 0,
+  "reverse": false,
+  "hz": [
+   28,
+   700
+  ]
+ },
+ {
+  "time": 25.673333333333332,
+  "role": "crumbling ground",
+  "source": "843339+554148+179341+422623",
+  "length": 4.56,
+  "pieces": 100
+ },
+ {
+  "time": 25.68333,
+  "role": "ground splits",
+  "source": 366086,
+  "offset": 0.09,
+  "rate": 0.9,
+  "length": 4.4,
+  "db": -12.5,
+  "pan": [
+   0.14,
+   -0.22
+  ],
+  "reverse": false,
+  "hz": [
+   44,
+   5200
+  ]
+ },
+ {
+  "time": 25.68333,
+  "role": "bass press",
+  "source": "mix.py",
+  "length": 2.7,
+  "db": -12.5
+ },
+ {
+  "time": 25.70333,
+  "role": "wave passes",
+  "source": 475893,
+  "offset": 0.32,
+  "rate": 0.5,
+  "length": 2.2,
+  "db": -18.5,
+  "pan": [
+   -0.8,
+   0.75
+  ],
+  "reverse": false,
+  "hz": [
+   45,
+   2600
+  ]
+ },
+ {
+  "time": 25.93333,
+  "role": "ground splits",
+  "source": 554148,
+  "offset": 3.91,
+  "rate": 0.62,
+  "length": 4.4,
+  "db": -19,
+  "pan": [
+   -0.6,
+   0.4
+  ],
+  "reverse": false,
+  "hz": [
+   110,
+   7200
+  ]
+ },
+ {
+  "time": 26.03333,
+  "role": "wave passes",
+  "source": 376801,
+  "offset": 20.65,
+  "rate": 0.6,
+  "length": 2.4,
+  "db": -25,
+  "pan": [
+   0.6,
+   -0.6
+  ],
+  "reverse": false,
+  "hz": [
+   60,
+   1800
+  ]
+ },
+ {
+  "time": 26.43333,
+  "role": "the pit",
+  "source": 864689,
+  "length": 14.7,
+  "db": -25,
+  "bed": true,
+  "hz": [
+   38,
+   300
+  ]
+ },
+ {
+  "time": 26.49333,
+  "role": "horn F3",
+  "source": "score.py",
+  "length": 1.35,
+  "db": -22.5
+ },
+ {
+  "time": 26.55333,
+  "role": "cliffs answer",
+  "source": 741175,
+  "offset": 0,
+  "rate": 0.8,
+  "length": 4.2,
+  "db": -20,
+  "pan": 0.7,
+  "reverse": false,
+  "hz": [
+   40,
+   900
+  ]
+ },
+ {
+  "time": 27.35333,
+  "role": "bass press Bb",
+  "source": "score.py",
+  "length": 1.26,
+  "db": -16.4
+ },
+ {
+  "time": 27.35333,
+  "role": "low brass Bb1",
+  "source": "score.py",
+  "length": 1.5,
+  "db": -25
+ },
+ {
+  "time": 27.35333,
+  "role": "low brass F2",
+  "source": "score.py",
+  "length": 1.5,
+  "db": -27
+ },
+ {
+  "time": 27.35333,
+  "role": "horn A3",
+  "source": "score.py",
+  "length": 1.5,
+  "db": -21.5
+ },
+ {
+  "time": 27.38333,
+  "role": "cliffs answer",
+  "source": 741175,
+  "offset": 0,
+  "rate": 0.7200000000000001,
+  "length": 4.2,
+  "db": -23.5,
+  "pan": -0.75,
+  "reverse": false,
+  "hz": [
+   40,
+   730
+  ]
+ },
+ {
+  "time": 28.41333,
+  "role": "bass lift C",
+  "source": "score.py",
+  "length": 1.187,
+  "db": -17.6
+ },
+ {
+  "time": 28.41333,
+  "role": "low brass C2",
+  "source": "score.py",
+  "length": 1.45,
+  "db": -25.5
+ },
+ {
+  "time": 28.41333,
+  "role": "low brass G2",
+  "source": "score.py",
+  "length": 1.45,
+  "db": -27.5
+ },
+ {
+  "time": 28.41333,
+  "role": "horn C4",
+  "source": "score.py",
+  "length": 1.5,
+  "db": -21.2
+ },
+ {
+  "time": 28.50933,
+  "role": "homeward",
+  "source": 60026,
+  "offset": 0,
+  "rate": 0.72,
+  "length": 0.48,
+  "db": -27,
+  "pan": [
+   0.7,
+   0
+  ],
+  "reverse": true,
+  "hz": [
+   120,
+   4600
+  ]
+ },
+ {
+  "time": 28.53333,
+  "role": "cliffs answer",
+  "source": 741175,
+  "offset": 0,
+  "rate": 0.64,
+  "length": 4.2,
+  "db": -27,
+  "pan": 0.3,
+  "reverse": false,
+  "hz": [
+   40,
+   560
+  ]
+ },
+ {
+  "time": 28.65,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.3,
+  "db": -27
+ },
+ {
+  "time": 28.676,
+  "role": "homeward",
+  "source": 60026,
+  "offset": 0,
+  "rate": 0.76,
+  "length": 0.48,
+  "db": -27,
+  "pan": [
+   -0.7,
+   0
+  ],
+  "reverse": true,
+  "hz": [
+   120,
+   4600
+  ]
+ },
+ {
+  "time": 28.84267,
+  "role": "homeward",
+  "source": 60026,
+  "offset": 0,
+  "rate": 0.7999999999999999,
+  "length": 0.48,
+  "db": -27,
+  "pan": [
+   0.7,
+   0
+  ],
+  "reverse": true,
+  "hz": [
+   120,
+   4600
+  ]
+ },
+ {
+  "time": 28.91333,
+  "role": "homeward lock",
+  "source": 342603,
+  "offset": 4.467,
+  "rate": 0.651,
+  "length": 0.8,
+  "db": -28,
+  "pan": 0.35,
+  "reverse": false,
+  "hz": [
+   50,
+   820
+  ]
+ },
+ {
+  "time": 28.93333,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 1.775,
+  "db": -24.0
+ },
+ {
+  "time": 29.00933,
+  "role": "homeward",
+  "source": 60026,
+  "offset": 0,
+  "rate": 0.84,
+  "length": 0.48,
+  "db": -27,
+  "pan": [
+   -0.7,
+   0
+  ],
+  "reverse": true,
+  "hz": [
+   120,
+   4600
+  ]
+ },
+ {
+  "time": 29.08,
+  "role": "homeward lock",
+  "source": 342603,
+  "offset": 4.467,
+  "rate": 0.869,
+  "length": 0.8,
+  "db": -28,
+  "pan": -0.35,
+  "reverse": false,
+  "hz": [
+   50,
+   820
+  ]
+ },
+ {
+  "time": 29.1,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 1.775,
+  "db": -23.4
+ },
+ {
+  "time": 29.176,
+  "role": "homeward",
+  "source": 60026,
+  "offset": 0,
+  "rate": 0.88,
+  "length": 0.48,
+  "db": -27,
+  "pan": [
+   0.7,
+   0
+  ],
+  "reverse": true,
+  "hz": [
+   120,
+   4600
+  ]
+ },
+ {
+  "time": 29.24667,
+  "role": "homeward lock",
+  "source": 342603,
+  "offset": 4.467,
+  "rate": 0.651,
+  "length": 0.8,
+  "db": -28,
+  "pan": 0.35,
+  "reverse": false,
+  "hz": [
+   50,
+   820
+  ]
+ },
+ {
+  "time": 29.26667,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 1.775,
+  "db": -22.8
+ },
+ {
+  "time": 29.41333,
+  "role": "homeward lock",
+  "source": 342603,
+  "offset": 4.467,
+  "rate": 0.869,
+  "length": 0.8,
+  "db": -28,
+  "pan": -0.35,
+  "reverse": false,
+  "hz": [
+   50,
+   820
+  ]
+ },
+ {
+  "time": 29.43333,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 1.775,
+  "db": -22.2
+ },
+ {
+  "time": 29.48,
+  "role": "all home",
+  "source": 342603,
+  "offset": 6.57,
+  "rate": 0.56,
+  "length": 3.2,
+  "db": -23,
+  "pan": 0,
+  "reverse": false,
+  "hz": [
+   42,
+   1500
+  ]
+ },
+ {
+  "time": 29.48,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 3.05,
+  "db": -16.5
+ },
+ {
+  "time": 29.48,
+  "role": "bass home D",
+  "source": "score.py",
+  "length": 6.753,
+  "db": -19.5
+ },
+ {
+  "time": 29.48,
+  "role": "low brass D2",
+  "source": "score.py",
+  "length": 6.753,
+  "db": -27
+ },
+ {
+  "time": 29.48,
+  "role": "low brass A2",
+  "source": "score.py",
+  "length": 6.753,
+  "db": -30
+ },
+ {
+  "time": 29.48,
+  "role": "horn D4",
+  "source": "score.py",
+  "length": 6.753,
+  "db": -23.6
+ },
+ {
+  "time": 29.58,
+  "role": "homeward lock",
+  "source": 342603,
+  "offset": 4.467,
+  "rate": 0.651,
+  "length": 0.8,
+  "db": -28,
+  "pan": 0.35,
+  "reverse": false,
+  "hz": [
+   50,
+   820
+  ]
+ },
+ {
+  "time": 29.6,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 1.775,
+  "db": -21.6
+ },
+ {
+  "time": 30.75,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.3,
+  "db": -31
+ },
+ {
+  "time": 33.45,
+  "role": "great drum",
+  "source": "mix.py",
+  "length": 2.3,
+  "db": -35
+ }
+]

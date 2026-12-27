@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "tenrings",
+  "version": "0.18.0",
+  "name": "Ten Rings",
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.tenrings.Entry"
+    ],
+    "client": [
+      "dev.tenrings.ClientEntry"
+    ]
+  },
+  "mixins": [
+    "tenrings.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "ascent": {
+    "sounds": [
+      {
+        "name": "tenrings:ascent",
+        "stream": true
+      }
+    ]
+  },
+  "orbit": {
+    "sounds": [
+      {
+        "name": "tenrings:orbit",
+        "stream": true
+      }
+    ]
+  },
+  "pressure": {
+    "sounds": [
+      {
+        "name": "tenrings:pressure",
+        "stream": true
+      }
+    ]
+  },
+  "release": {
+    "sounds": [
+      {
+        "name": "tenrings:release",
+        "stream": true
+      }
+    ]
+  }
+}

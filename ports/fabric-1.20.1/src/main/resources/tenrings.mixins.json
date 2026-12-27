@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "dev.tenrings.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "HudMixin",
+    "KeyboardMixin",
+    "StreamMixin",
+    "HandMixin",
+    "ToastMixin",
+    "ArmMixin",
+    "PlayerMixin",
+    "CameraMixin",
+    "RollMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

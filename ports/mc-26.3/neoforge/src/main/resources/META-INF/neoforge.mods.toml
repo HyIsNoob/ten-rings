@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[3,)"
+license="All Rights Reserved"
+[[mods]]
+modId="tenrings"
+version="0.18.0"
+displayName="Ten Rings"
+[[dependencies.tenrings]]
+modId="neoforge"
+type="required"
+versionRange="[26.3.0.99,)"
+side="BOTH"
+[[dependencies.tenrings]]
+modId="minecraft"
+type="required"
+versionRange="[26.3,26.4)"
+side="BOTH"
+[[mixins]]
+config="tenrings.mixins.json"

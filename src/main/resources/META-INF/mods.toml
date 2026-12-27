@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="tenrings"
+version="0.18.0"
+displayName="Ten Rings"
+description='''Cast ten rings into the sky to hold two colliding worlds apart.'''
+[[dependencies.tenrings]]
+modId="forge"
+mandatory=true
+versionRange="[47.3,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.tenrings]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

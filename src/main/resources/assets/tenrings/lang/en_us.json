@@ -1,0 +1,12 @@
+{
+  "item.tenrings.ten_rings": "Ten Rings",
+  "tenrings.tip": "Use • Destroys terrain and deals heavy damage ahead",
+  "tenrings.preview": "Sneak + use to preview only • During the film: Esc to look around, Sneak to cancel",
+  "gamerule.tenringsBreakBlocks": "Ten Rings break blocks",
+  "gamerule.tenrings.break_blocks": "Ten Rings break blocks",
+  "key.tenrings.view": "Ten Rings • Toggle cinematic",
+  "tenrings.view": "Toggle cinematic in Controls • Ten Rings",
+  "tenrings.movie": "Ten Rings • Cinematic camera",
+  "tenrings.world": "Ten Rings • World view",
+  "tenrings.gl": "Ten Rings requires OpenGL. Select OpenGL in Video Settings and restart Minecraft."
+}
